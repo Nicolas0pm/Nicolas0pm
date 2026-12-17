@@ -1,58 +1,85 @@
-## Hola, soy Nicolás Rodríguez
+<h1 align="center"><b>Hola, soy Nicolás Rodríguez </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-Estudiante de **octavo semestre de Ingeniería de Software** en la Universidad Manuela Beltrán (Bogotá, Colombia). Me interesan el desarrollo web de punta a punta y la **ciberseguridad**: construyo aplicaciones completas, las despliego y pienso en su seguridad desde el diseño.
+<p align="center">
+  <b>Estudiante de Ingeniería de Software · Desarrollo web y ciberseguridad</b><br>
+  📍 Bogotá, Colombia
+</p>
 
-Busco una **práctica profesional** donde aportar y seguir aprendiendo.
+<img align="right" width="320px" alt="Desarrollador programando frente a dos monitores" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-nicolas0pm.github.io-FFB224?style=for-the-badge&logo=githubpages&logoColor=black)](https://nicolas0pm.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-esteban-rodriguez-calderon-783b63456/)
-[![Correo](https://img.shields.io/badge/Correo-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicolas.e.rodriguez.18@gmail.com)
-[![CV](https://img.shields.io/badge/CV-Descargar_PDF-2b3137?style=for-the-badge&logo=readdotcv&logoColor=white)](https://nicolas0pm.github.io/cv/Nicolas-Rodriguez-CV.pdf)
+### 🧑‍💻 Sobre mí
 
----
+Estudio **octavo semestre de Ingeniería de Software** en la Universidad Manuela Beltrán. Me gusta construir aplicaciones web de punta a punta: diseño la base de datos, programo el backend y el frontend, las despliego y pienso en su seguridad desde el principio.
 
-### Proyectos destacados
+- 🎯 Busco una **práctica profesional** donde aportar y seguir creciendo.
+- 🔐 Me interesa la **ciberseguridad**: tengo certificaciones de Cisco en ethical hacking y redes (CCNA).
+- 🌱 Ahora mismo aprendo más sobre seguridad en aplicaciones web y despliegue con Docker y CI/CD.
+- 🤝 Abierto a colaborar en proyectos de código abierto.
+- 📫 Escríbeme a: <a href="mailto:nicolas.e.rodriguez.18@gmail.com">nicolas.e.rodriguez.18@gmail.com</a>
+- 📄 Mi hoja de vida: <a href="https://nicolas0pm.github.io/cv/Nicolas-Rodriguez-CV.pdf">descargar CV (PDF)</a>
 
-| Proyecto | Qué es | Stack | Enlaces |
-|---|---|---|---|
-| **ERP Comercial para PyMEs** | Ventas, compras, inventario con kárdex, cobros, facturas en PDF y permisos por rol. Demo pública de solo lectura. | FastAPI · PostgreSQL · React · TypeScript · Docker | [Demo](https://erp-snowy-six.vercel.app) · [Código](https://github.com/Nicolas0pm/erp) |
-| **Pizarra colaborativa** | Varias personas dibujan a la vez con cursores en directo. Incluye un servidor MCP para que una IA dibuje diagramas. | React · TypeScript · Node.js · WebSocket | [Demo](https://pizarra-tikf.onrender.com) · [Código](https://github.com/Nicolas0pm/pizarra) |
-| **Showroom 3D de zapatillas** | Tienda virtual en 3D: recorres una sala, tomas un zapato, lo giras y eliges color y talla. Proyecto en equipo. | React · Three.js · GSAP · Blender | [Demo](https://showroom-zapatos.vercel.app) · [Código](https://github.com/Nicolas0pm/showroom-zapatos) |
-| **Portafolio** | Sitio estático con CSP estricta, accesibilidad AA y pruebas automáticas antes de cada despliegue. | Vite · TypeScript · Playwright | [Sitio](https://nicolas0pm.github.io/) · [Código](https://github.com/Nicolas0pm/Nicolas0pm.github.io) |
+<br clear="right"/>
 
-> Las demos de Render están en plan gratuito: la primera carga puede tardar cerca de un minuto.
+## 🚀 Proyectos destacados
 
-### Tecnologías
+| Proyecto | Descripción | Enlaces |
+|---|---|---|
+| 🧾 **ERP Comercial para PyMEs** | Ventas, compras, inventario con kárdex, facturas en PDF y permisos por rol. FastAPI + PostgreSQL + React. | [Demo](https://erp-snowy-six.vercel.app) · [Código](https://github.com/Nicolas0pm/erp) |
+| ✏️ **Pizarra colaborativa** | Dibujo en tiempo real con cursores en directo y un servidor MCP para que una IA dibuje diagramas. Node.js + WebSocket + React. | [Demo](https://pizarra-tikf.onrender.com) · [Código](https://github.com/Nicolas0pm/pizarra) |
+| 👟 **Showroom 3D de zapatillas** | Tienda virtual en 3D con Three.js, animaciones GSAP y modelos hechos en Blender. Proyecto en equipo. | [Demo](https://showroom-zapatos.vercel.app) · [Código](https://github.com/Nicolas0pm/showroom-zapatos) |
+| 🌐 **Portafolio** | Sitio estático con CSP estricta, accesibilidad AA y pruebas automáticas antes de cada despliegue. | [Sitio](https://nicolas0pm.github.io/) · [Código](https://github.com/Nicolas0pm/Nicolas0pm.github.io) |
 
-**Lenguajes**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+## 🛠️ Mis habilidades
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+<h4>Lenguajes</h4>
+<span>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
+</span>
 
-**Backend y datos**
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+<h4>Frameworks y librerías</h4>
+<span>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+</span>
 
-**Herramientas y DevOps**
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?logo=render&logoColor=white)
+<h4>Bases de datos, herramientas y DevOps</h4>
+<span>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black">
+</span>
 
-### Certificaciones (Cisco Networking Academy)
+<h4>Certificaciones · Cisco Networking Academy</h4>
+<span>
+  <img src="https://img.shields.io/badge/CCNA-Switching_Routing_Wireless-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/Ethical_Hacker-Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+  <img src="https://img.shields.io/badge/Cybersecurity-Introduction-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+</span>
 
-- **CCNA: Switching, Routing, and Wireless Essentials**
-- **Ethical Hacker**
-- Introduction to Cybersecurity · Python Essentials 1 · JavaScript Essentials · HTML Essentials · CSS Essentials
+## 🌎 Encuéntrame en
+
+<a href="https://nicolas0pm.github.io/">
+  <img src="https://img.shields.io/badge/Portafolio-FFB224?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portafolio">
+</a>
+<a href="https://www.linkedin.com/in/nicolas-esteban-rodriguez-calderon-783b63456/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:nicolas.e.rodriguez.18@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
+</a>
+<a href="https://nicolas0pm.github.io/cv/Nicolas-Rodriguez-CV.pdf">
+  <img src="https://img.shields.io/badge/Descargar_CV-2B3137?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Descargar CV">
+</a>
